@@ -15,7 +15,7 @@
     "parse-server": "~2.2.12"
   },
   "scripts": {
-    "start": "node index.js"
+    "start": "node init && node index.js"
   },
   "engines": {
     "node": ">=4.3"
