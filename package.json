@@ -11,11 +11,11 @@
   "dependencies": {
     "express": "~4.11.x",
     "kerberos": "~0.0.x",
-    "parse": "~1.8.0",
+    "parse": "~8.6.0",
     "parse-server": "~2.2.12"
   },
   "scripts": {
-    "start": "node index.js"
+    "start": "node init && node index.js"
   },
   "engines": {
     "node": ">=4.3"
